@@ -1,0 +1,25 @@
+--cpu Cortex-M3
+"arduinoavrisp\startup_stm32f103xe.o"
+"arduinoavrisp\main.o"
+"arduinoavrisp\stm32f1xx_it.o"
+"arduinoavrisp\stm32f1xx_hal_msp.o"
+"arduinoavrisp\stm32f1xx_hal_gpio_ex.o"
+"arduinoavrisp\stm32f1xx_hal_spi.o"
+"arduinoavrisp\stm32f1xx_hal.o"
+"arduinoavrisp\stm32f1xx_hal_rcc.o"
+"arduinoavrisp\stm32f1xx_hal_rcc_ex.o"
+"arduinoavrisp\stm32f1xx_hal_gpio.o"
+"arduinoavrisp\stm32f1xx_hal_dma.o"
+"arduinoavrisp\stm32f1xx_hal_cortex.o"
+"arduinoavrisp\stm32f1xx_hal_pwr.o"
+"arduinoavrisp\stm32f1xx_hal_flash.o"
+"arduinoavrisp\stm32f1xx_hal_flash_ex.o"
+"arduinoavrisp\stm32f1xx_hal_exti.o"
+"arduinoavrisp\stm32f1xx_hal_tim.o"
+"arduinoavrisp\stm32f1xx_hal_tim_ex.o"
+"arduinoavrisp\stm32f1xx_hal_uart.o"
+"arduinoavrisp\system_stm32f1xx.o"
+--library_type=microlib --strict --scatter "ArduinoAVRISP\ArduinoAVRISP.sct"
+--summary_stderr --info summarysizes --map --xref --callgraph --symbols
+--info sizes --info totals --info unused --info veneers
+--list "ArduinoAVRISP.map" -o ArduinoAVRISP\ArduinoAVRISP.axf
